@@ -14,4 +14,4 @@ No wrong turn, no dead signal, no "recalculating" loop. The surrender is a resig
 
 ## Length
 
-The line is 105 characters, inside the 200-character gate.
+The line is 100 characters, inside the 200-character gate.
